@@ -37,7 +37,7 @@ const SideDecorations = () => {
           </a>
           
           <a
-            href="https://linkedin.com/in/mugisha-pacifique"
+            href="https://www.linkedin.com/in/pacifique-mugisha-449a4a3b0"
             target="_blank"
             rel="noopener noreferrer"
             className="group relative w-12 h-12 rounded-lg bg-transparent flex items-center justify-center hover:scale-110 transition-all duration-300"
@@ -103,24 +103,24 @@ const SideDecorations = () => {
           <motion.div
             whileHover={{ scale: 1.05 }}
             className="w-12 h-12 rounded-lg bg-transparent flex flex-col items-center justify-center cursor-default group relative"
-            title="Years of Experience"
+            title="Software Engineer at eFiche"
           >
-            <span className="text-lg font-bold text-primary-600 dark:text-primary-400">5+</span>
-            <span className="text-[8px] leading-none text-gray-600 dark:text-gray-400">Years</span>
+            <span className="text-lg font-bold text-primary-600 dark:text-primary-400">2025</span>
+            <span className="text-[8px] leading-none text-gray-600 dark:text-gray-400">eFiche</span>
             <span className="absolute right-full mr-3 px-3 py-1 bg-primary-600 text-white text-sm rounded-lg opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap">
-              Years Experience
+              Software Engineer since 2025
             </span>
           </motion.div>
 
           <motion.div
             whileHover={{ scale: 1.05 }}
             className="w-12 h-12 rounded-lg bg-transparent flex flex-col items-center justify-center cursor-default group relative"
-            title="Projects Completed"
+            title="Production systems"
           >
-            <span className="text-lg font-bold text-secondary-600 dark:text-secondary-400">25+</span>
-            <span className="text-[8px] leading-none text-gray-600 dark:text-gray-400">Projects</span>
+            <span className="text-lg font-bold text-secondary-600 dark:text-secondary-400">5</span>
+            <span className="text-[8px] leading-none text-gray-600 dark:text-gray-400">Systems</span>
             <span className="absolute right-full mr-3 px-3 py-1 bg-secondary-600 text-white text-sm rounded-lg opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap">
-              Projects Completed
+              Production systems
             </span>
           </motion.div>
 
@@ -154,7 +154,7 @@ const SideDecorations = () => {
           >
             <FaBriefcase className="text-green-500 text-2xl" />
             <span className="absolute right-full mr-3 px-3 py-1 bg-green-600 text-white text-sm rounded-lg opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap">
-              Available for Work
+              Software Engineer at eFiche
             </span>
           </motion.div>
         </div>

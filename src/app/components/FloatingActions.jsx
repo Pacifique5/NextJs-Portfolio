@@ -32,7 +32,7 @@ const FloatingActions = () => {
     {
       icon: <FaLinkedin />,
       label: "LinkedIn",
-      onClick: () => window.open("https://linkedin.com/in/mugisha-pacifique", "_blank"),
+      onClick: () => window.open("https://www.linkedin.com/in/pacifique-mugisha-449a4a3b0", "_blank"),
       color: "from-blue-600 to-blue-800",
     },
   ];

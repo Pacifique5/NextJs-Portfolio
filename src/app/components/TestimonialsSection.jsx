@@ -2,60 +2,57 @@
 import React, { useState, useEffect, useRef } from "react";
 import { motion } from "framer-motion";
 import { useInView } from "react-intersection-observer";
-import { FaQuoteLeft, FaStar } from "react-icons/fa";
-import Image from "next/image";
+import { FaCertificate } from "react-icons/fa";
 
 const testimonials = [
   {
     id: 1,
-    name: "John Doe",
-    role: "Senior Developer at Tech Company",
-    relationship: "Colleague",
-    image: "/images/7.png",
-    text: "Working with Pacifique was an incredible experience. His dedication to clean code and innovative solutions is unmatched. He consistently delivered high-quality work and was always willing to help team members.",
-    rating: 5,
-    date: "January 2024"
+    name: "ALX Africa",
+    role: "Software Engineering & AI Specialization",
+    relationship: "Intensive training",
   },
   {
     id: 2,
-    name: "Jane Smith",
-    role: "Project Manager",
-    relationship: "Supervisor",
-    image: "/images/8.png",
-    text: "Pacifique demonstrated exceptional problem-solving skills and leadership throughout our project. His ability to learn new technologies quickly and apply them effectively made him an invaluable team member.",
-    rating: 5,
-    date: "December 2023"
+    name: "ThinkCyber",
+    role: "Cybersecurity & Systems Defense",
+    relationship: "Intensive training",
   },
   {
     id: 3,
-    name: "Alex Johnson",
-    role: "Full-Stack Developer",
-    relationship: "Colleague",
-    image: "/images/10.png",
-    text: "I had the pleasure of collaborating with Pacifique on multiple projects. His technical expertise in React and Next.js, combined with his excellent communication skills, made every project a success.",
-    rating: 5,
-    date: "November 2023"
+    name: "DTP Academy",
+    role: "DevOps (Beginner, Intermediate, Advanced) & Software Engineering",
+    relationship: "Intensive training",
   },
   {
     id: 4,
-    name: "Sarah Williams",
-    role: "UI/UX Designer",
-    relationship: "Team Member",
-    image: "/images/12.png",
-    text: "Pacifique's attention to detail and commitment to creating user-friendly interfaces is remarkable. He bridges the gap between design and development seamlessly.",
-    rating: 5,
-    date: "October 2023"
+    name: "Code Alpha",
+    role: "Python & Full-Stack Web Development",
+    relationship: "Intensive training",
   },
   {
     id: 5,
-    name: "Michael Brown",
-    role: "Tech Lead",
-    relationship: "Mentor",
-    image: "/images/7.png",
-    text: "As Pacifique's mentor, I've watched him grow into an exceptional developer. His passion for learning and his ability to tackle complex challenges head-on is truly inspiring.",
-    rating: 5,
-    date: "September 2023"
-  }
+    name: "Cyberium",
+    role: "Linux Administration, Python & Network Security",
+    relationship: "Intensive training",
+  },
+  {
+    id: 6,
+    name: "HackerRank",
+    role: "Problem Solving — Algorithms & Data Structures",
+    relationship: "Credential",
+  },
+  {
+    id: 7,
+    name: "Harvard",
+    role: "Remote Internship — Global Professional Skills",
+    relationship: "Internship",
+  },
+  {
+    id: 8,
+    name: "Yale University",
+    role: "Yale Young African Scholars Program",
+    relationship: "Scholars program",
+  },
 ];
 
 const TestimonialCard = ({ testimonial }) => {
@@ -63,43 +60,18 @@ const TestimonialCard = ({ testimonial }) => {
     <div className="flex-shrink-0 w-[350px] md:w-[400px] bg-white dark:bg-gray-800 rounded-2xl p-6 shadow-xl border border-gray-200 dark:border-gray-700 hover:border-primary-500 dark:hover:border-primary-500 transition-all duration-300 mx-3">
       {/* Quote Icon */}
       <div className="mb-4">
-        <FaQuoteLeft className="text-3xl text-primary-500/20" />
+        <FaCertificate className="text-3xl text-primary-500/40" />
       </div>
 
-      {/* Testimonial Text */}
-      <p className="text-gray-700 dark:text-gray-300 text-base leading-relaxed mb-4 italic line-clamp-4">
-        "{testimonial.text}"
+      <h4 className="text-xl font-bold text-gray-900 dark:text-white mb-2">
+        {testimonial.name}
+      </h4>
+      <p className="text-gray-700 dark:text-gray-300 text-base leading-relaxed mb-4">
+        {testimonial.role}
       </p>
-
-      {/* Rating */}
-      <div className="flex gap-1 mb-4">
-        {[...Array(testimonial.rating)].map((_, i) => (
-          <FaStar key={i} className="text-yellow-400 text-lg" />
-        ))}
-      </div>
-
-      {/* Author Info */}
-      <div className="flex items-center gap-3 pt-4 border-t border-gray-200 dark:border-gray-700">
-        <div className="relative w-12 h-12 rounded-full overflow-hidden border-2 border-primary-500 flex-shrink-0">
-          <Image
-            src={testimonial.image}
-            alt={testimonial.name}
-            fill
-            className="object-cover"
-          />
-        </div>
-        <div className="flex-1 min-w-0">
-          <h4 className="text-base font-bold text-gray-900 dark:text-white truncate">
-            {testimonial.name}
-          </h4>
-          <p className="text-sm text-gray-600 dark:text-gray-400 truncate">
-            {testimonial.role}
-          </p>
-          <p className="text-xs text-primary-600 dark:text-primary-400">
-            {testimonial.relationship} • {testimonial.date}
-          </p>
-        </div>
-      </div>
+      <p className="text-xs font-medium uppercase tracking-wide text-primary-600 dark:text-primary-400">
+        {testimonial.relationship}
+      </p>
     </div>
   );
 };
@@ -149,7 +121,7 @@ const TestimonialsSection = () => {
   }, [isPaused]);
 
   return (
-    <section id="testimonials" className="py-20 relative overflow-hidden">
+    <section id="credentials" className="py-20 relative overflow-hidden">
       {/* Background Elements */}
       <div className="absolute top-0 left-0 w-96 h-96 bg-secondary-500 rounded-full mix-blend-multiply filter blur-3xl opacity-10 animate-float"></div>
       <div className="absolute bottom-0 right-0 w-96 h-96 bg-primary-500 rounded-full mix-blend-multiply filter blur-3xl opacity-10 animate-float" style={{ animationDelay: '2s' }}></div>
@@ -164,11 +136,11 @@ const TestimonialsSection = () => {
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold mb-4">
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary-500 to-secondary-500">
-              Testimonials & Recommendations
+              Credentials & References
             </span>
           </h2>
           <p className="text-gray-600 dark:text-gray-300 text-lg max-w-2xl mx-auto">
-            What colleagues, mentors, and team members say about working with me
+            Training and programs from the CV. The full set of 25+ credentials is available on request.
           </p>
         </div>
 
@@ -203,29 +175,32 @@ const TestimonialsSection = () => {
         >
           <div className="text-center p-6 bg-white dark:bg-gray-800 rounded-xl shadow-lg border border-gray-200 dark:border-gray-700">
             <div className="text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-primary-500 to-secondary-500 mb-2">
-              {testimonials.length}+
+              25+
             </div>
             <div className="text-gray-600 dark:text-gray-400 text-sm">
-              Recommendations
+              Verified credentials
             </div>
           </div>
           <div className="text-center p-6 bg-white dark:bg-gray-800 rounded-xl shadow-lg border border-gray-200 dark:border-gray-700">
             <div className="text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-primary-500 to-secondary-500 mb-2">
-              5.0
+              RCA
             </div>
             <div className="text-gray-600 dark:text-gray-400 text-sm">
-              Average Rating
+              info@rca.ac.rw
             </div>
           </div>
           <div className="text-center p-6 bg-white dark:bg-gray-800 rounded-xl shadow-lg border border-gray-200 dark:border-gray-700">
             <div className="text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-primary-500 to-secondary-500 mb-2">
-              100%
+              eFiche
             </div>
-            <div className="text-gray-600 dark:text-gray-400 text-sm">
-              Would Recommend
+            <div className="text-gray-600 dark:text-gray-400 text-sm break-all">
+              info@efiche.africa
             </div>
           </div>
         </motion.div>
+        <p className="text-center text-sm text-gray-500 dark:text-gray-400 mt-6 max-w-2xl mx-auto">
+          References: Rwanda Coding Academy in Nyabihu, and the eFiche engineering team in Kigali. Both are available on request.
+        </p>
       </motion.div>
     </section>
   );

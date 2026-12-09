@@ -56,10 +56,10 @@ const EmailSection = () => {
           try my best to get back to you!
         </p>
         <div className="socials flex flex-row gap-2">
-          <Link href="https://github.com/mfique" target="_blank" rel="noopener noreferrer">
+          <Link href="https://github.com/Pacifique5" target="_blank" rel="noopener noreferrer">
             <Image src={GithubIcon} alt="Github Icon" />
           </Link>
-          <Link href="https://www.linkedin.com/in/mugisha-pacifique-347811367/" target="_blank" rel="noopener noreferrer">
+          <Link href="https://www.linkedin.com/in/pacifique-mugisha-449a4a3b0" target="_blank" rel="noopener noreferrer">
             <Image src={LinkedinIcon} alt="Linkedin Icon" />
           </Link>
         </div>

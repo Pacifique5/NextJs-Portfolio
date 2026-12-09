@@ -208,7 +208,7 @@ export const Loader = () => {
                   },
                 }}
               >
-                Full-Stack Developer | AI Enthusiast
+                Full-Stack Software Engineer | eFiche
               </motion.p>
             </div>
 

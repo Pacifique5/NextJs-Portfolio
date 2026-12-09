@@ -43,13 +43,13 @@ const EnhancedHeroSection = () => {
           <div className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-6 h-20">
             <TypeAnimation
               sequence={[
-                "Full-Stack Developer",
+                "Full-Stack Software Engineer",
                 2000,
-                "AI Enthusiast",
+                "Systems Developer",
                 2000,
-                "Open-Source Contributor",
+                "Cybersecurity Graduate",
                 2000,
-                "Problem Solver",
+                "Software Engineer at eFiche",
                 2000,
               ]}
               wrapper="span"
@@ -60,10 +60,10 @@ const EnhancedHeroSection = () => {
           </div>
 
           <p className="text-gray-600 dark:text-gray-300 text-base sm:text-lg mb-8 lg:text-xl max-w-2xl mx-auto lg:mx-0 leading-relaxed">
-            Passionate Full-Stack Developer specializing in <span className="text-primary-500 font-semibold">Next.js</span>, 
-            <span className="text-secondary-500 font-semibold"> React</span>, and 
-            <span className="text-accent-purple font-semibold"> AI</span>. Building innovative solutions 
-            with a focus on user experience and performance.
+            Full-Stack Software Engineer and Cybersecurity graduate from Rwanda Coding Academy.
+            I ship production systems in <span className="text-primary-500 font-semibold">Next.js</span>,
+            <span className="text-secondary-500 font-semibold"> TypeScript</span>, and
+            <span className="text-accent-purple font-semibold"> Python</span> — hospital workflows at eFiche, dispatch for Nyaruka, and offline access with CacheNet.
           </p>
 
           {/* Quick Contact Info */}
@@ -90,8 +90,8 @@ const EnhancedHeroSection = () => {
               </span>
             </Link>
             <a
-              href="/MUGISHA PACIFIQUE.pdf"
-              download
+              href="/Mugisha-Pacifique-CV.pdf"
+              download="Mugisha Pacifique CV.pdf"
               className="px-8 py-4 rounded-full border-2 border-primary-500 text-primary-500 dark:text-primary-400 hover:bg-primary-500 hover:text-white font-semibold shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300 text-center"
             >
               Download CV
@@ -109,7 +109,7 @@ const EnhancedHeroSection = () => {
               <FaGithub className="text-xl" />
             </a>
             <a
-              href="https://linkedin.com/in/mugisha-pacifique"
+              href="https://www.linkedin.com/in/pacifique-mugisha-449a4a3b0"
               target="_blank"
               rel="noopener noreferrer"
               className="w-12 h-12 rounded-full bg-gray-100 dark:bg-gray-800 flex items-center justify-center hover:bg-primary-500 hover:text-white transition-all duration-300 transform hover:scale-110 hover:-translate-y-1"

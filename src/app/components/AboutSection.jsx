@@ -10,11 +10,11 @@ const TAB_DATA = [
     id: "skills",
     content: (
       <ul className="list-disc pl-2 text-gray-600 dark:text-[#ADB7BE]">
-        <li>Languages: Javascript, Python, PHP, Java, Dart, HTML, CSS.</li>
-        <li>Framework/Libraries: React, Next.js, Node.js, Flutter, React Native, Spring Boot.</li>
-        <li>Tools/Platforms: Git, Github, REST, APIs, Docker.</li>
-        <li>Other Skills: MicroServices, API Development, Unit Testing, Agile Development</li>
-        <li>Soft Skills: Team-Work, Communication, Problem-Solving, Adaptability, Time-Management.</li>
+        <li>Languages: JavaScript, TypeScript, Python, Java, C/C++, PHP, SQL, Bash, HTML, CSS.</li>
+        <li>Frameworks: Next.js, React, React Native, Node.js, NestJS, Express, Django, Laravel.</li>
+        <li>Data &amp; infra: PostgreSQL, MongoDB, MySQL, Redis, SQLite, Docker, Linux, GitHub Actions.</li>
+        <li>Security: WebAuthn, RBAC, offline-first caching, threat modeling.</li>
+        <li>Languages spoken: Kinyarwanda, English, French, Swahili.</li>
       </ul>
     ),
   },
@@ -23,10 +23,9 @@ const TAB_DATA = [
     id: "education",
     content: (
       <ul className="list-disc pl-2 text-gray-600 dark:text-[#ADB7BE]">
-        <li>Nursery School: Kigali Parents School</li>
-        <li>Primary School: Remera Academy I</li>
-        <li>Ordinary Level: Petit Semnaire Virgo Fidelis</li>
-        <li>Advanced Level: Rwanda Coding Academy</li>
+        <li>Advanced Diploma in Software Engineering, Embedded Systems &amp; Cybersecurity</li>
+        <li>Rwanda Coding Academy (RCA), Nyabihu — September 2023 to July 2026</li>
+        <li>Coursework includes software architecture, databases, networks, Linux, cryptography, and machine learning foundations.</li>
       </ul>
     ),
   },
@@ -35,21 +34,22 @@ const TAB_DATA = [
     id: "certifications",
     content: (
       <ul className="list-disc pl-2 text-gray-600 dark:text-[#ADB7BE]">
-        <li>AI Career Essentials</li>
-        <li>Intro To Cyber</li>
-        <li>Python Fundamentals</li>
-        <li>Network Research</li>
-        <li>Linux Fundamentals</li>
-        <li>Remote Work Revolution for Everyone</li>
-        <li>Ideation And Ideation</li>
+        <li>ALX Africa — Software Engineering &amp; AI</li>
+        <li>ThinkCyber — Cybersecurity &amp; Systems Defense</li>
+        <li>DTP Academy — DevOps and Software Engineering</li>
+        <li>Code Alpha — Python &amp; Full-Stack Web Development</li>
+        <li>Cyberium — Linux, Python &amp; Network Security</li>
+        <li>HackerRank — Algorithms &amp; Data Structures</li>
+        <li>Harvard Remote Internship — Global Professional Skills</li>
+        <li>Yale Young African Scholars Program</li>
       </ul>
     ),
   },
 ];
 
-const aboutText = `I am Mugisha Pacifique, a Full-Stack Developer and Software Engineer studying at Rwanda Coding Academy.
-I specialize in JavaScript, Python, PHP, Java, and Dart, with experience in React, Django, Flutter, and Spring Boot. Skilled in Git, REST APIs, and databases like MySQL and PostgreSQL, I build scalable and efficient applications. Beyond tech,I have strong leadership, teamwork, and problem-solving skills, serving as a reading club leader and Vice President of the Red Cross at my college.
-I am adaptable, eager to learn, and open to new opportunities in tech and innovation.`;
+const aboutText = `I am Mugisha Pacifique, a full-stack software engineer and cybersecurity graduate of Rwanda Coding Academy, now a Software Engineer at eFiche in Kigali.
+I design production systems: hospital record workflows, dispatch logistics for Nyaruka, biometric attendance with WebAuthn, and offline curriculum delivery with CacheNet.
+I work across JavaScript, TypeScript, Python, and Java, and I keep learning through ALX, ThinkCyber, and the rest of a 25+ credential set.`;
 // function splitTextByWords(text, wordsPerLine = 12) {
 //   const words = text.split(' ');
 //   let lines = [];

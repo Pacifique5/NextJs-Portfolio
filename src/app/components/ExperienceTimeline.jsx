@@ -5,52 +5,44 @@ import { useInView } from "react-intersection-observer";
 
 const experiences = [
   {
-    title: "ALX Africa",
-    role: "Software Engineering & AI Internship",
-    period: "2024",
-    description: "Advanced software engineering practices and AI/ML implementation",
-    icon: "🎓",
+    title: "eFiche",
+    role: "Software Engineer",
+    period: "2025 – Present",
+    description: "Build and maintain full-stack hospital operations platforms and electronic medical record workflows, with strict role-based access for Super Admin, Medical Officer, and Registrar.",
+    icon: "🏥",
     color: "from-primary-500 to-primary-600"
   },
   {
-    title: "Harvard Remote Internship",
-    role: "Global Remote Work & Professional Skills",
-    period: "2024",
-    description: "Remote collaboration, professional development, and global teamwork",
-    icon: "🌍",
+    title: "Nyaruka",
+    role: "Software Developer · Nyaruka.rw & Mobile",
+    period: "2026",
+    description: "Developed ordering modules, live dispatch, and dynamic cart flows for consumers, vendors, and delivery agents on the web and on mobile.",
+    icon: "🚚",
     color: "from-secondary-500 to-secondary-600"
   },
   {
-    title: "Code Alpha",
-    role: "Python & Web Development Internship",
-    period: "2023-2024",
-    description: "Full-stack web development with Python frameworks",
-    icon: "💻",
+    title: "E-Record",
+    role: "Lead Architect & Systems Developer",
+    period: "In production",
+    description: "Deployed a student records platform with Next.js, NestJS, and MongoDB for Mère du Verbe and Marie Merci, cutting semester reporting from days to minutes.",
+    icon: "🎓",
     color: "from-accent-purple to-accent-pink"
   },
   {
-    title: "ThinkCyber",
-    role: "Cybersecurity & Systems Security",
-    period: "2023",
-    description: "Security protocols, penetration testing, and system hardening",
-    icon: "🔒",
+    title: "BioAccess",
+    role: "Lead Engineer · Identity & Attendance",
+    period: "Systems architecture",
+    description: "Hardware-free attendance on Next.js, TypeScript, PostgreSQL, and WebAuthn, binding public keys to server challenges so one person cannot clock in for another.",
+    icon: "🔐",
     color: "from-accent-orange to-red-500"
   },
   {
-    title: "DTP Academy",
-    role: "DevOps & Software Engineering",
-    period: "2023",
-    description: "CI/CD pipelines, containerization, and cloud infrastructure",
-    icon: "⚙️",
+    title: "CacheNet",
+    role: "Full-Stack Engineer · Offline-First Delivery",
+    period: "Field deployment",
+    description: "Web and mobile architecture with Next.js, React Native, Java, and Node.js so rural schools can open curriculum files through a local edge proxy without cellular data.",
+    icon: "📡",
     color: "from-blue-500 to-indigo-600"
-  },
-  {
-    title: "Cyberium",
-    role: "Linux, Python & Networking",
-    period: "2022-2023",
-    description: "System administration, scripting, and network architecture",
-    icon: "🐧",
-    color: "from-green-500 to-teal-600"
   }
 ];
 
@@ -119,7 +111,7 @@ const ExperienceTimeline = () => {
             </span>
           </h2>
           <p className="text-gray-600 dark:text-gray-300 text-lg max-w-2xl mx-auto">
-            My journey through internships, training programs, and professional development
+            Production work and systems I have designed, from hospital records at eFiche to offline delivery in rural schools. Advanced Diploma at Rwanda Coding Academy, September 2023 – July 2026.
           </p>
         </div>
 
@@ -143,8 +135,8 @@ const ExperienceTimeline = () => {
           className="mt-16 text-center"
         >
           <div className="inline-block bg-gradient-to-r from-primary-500 to-secondary-500 rounded-2xl p-6 shadow-xl">
-            <p className="text-white text-lg font-semibold mb-2">🏆 25+ Verified Certificates</p>
-            <p className="text-white/90 text-sm">Cybersecurity • Linux • AI • Python • Remote Work • Software Engineering</p>
+            <p className="text-white text-lg font-semibold mb-2">🏆 25+ Verified Credentials</p>
+            <p className="text-white/90 text-sm">ALX Africa · ThinkCyber · DTP Academy · Code Alpha · Cyberium · HackerRank · Harvard · Yale Young African Scholars</p>
           </div>
         </motion.div>
       </motion.div>

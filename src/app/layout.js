@@ -4,9 +4,9 @@ import { Inter } from 'next/font/google'
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata = {
-  title: 'Mugisha Pacifique | Full-Stack Developer & AI Enthusiast',
-  description: 'Portfolio of Mugisha Pacifique - Full-Stack Web Developer specializing in Next.js, React, AI, and innovative web solutions. Based in Rwanda.',
-  keywords: 'Full-Stack Developer, Web Developer, AI Developer, Next.js, React, Node.js, Python, Rwanda, Mugisha Pacifique',
+  title: 'Mugisha Pacifique | Full-Stack Software Engineer',
+  description: 'Portfolio of Mugisha Pacifique, a full-stack software engineer and cybersecurity graduate in Kigali. Software Engineer at eFiche, building systems with Next.js, TypeScript, and Python.',
+  keywords: 'Mugisha Pacifique, Full-Stack Software Engineer, eFiche, Next.js, TypeScript, Python, Cybersecurity, Kigali, Rwanda',
   authors: [{ name: 'Mugisha Pacifique' }],
   icons: {
     icon: '/briefcase.svg',
@@ -14,8 +14,8 @@ export const metadata = {
     apple: '/briefcase.svg',
   },
   openGraph: {
-    title: 'Mugisha Pacifique | Full-Stack Developer',
-    description: 'Passionate Full-Stack Developer building innovative solutions with Next.js, React, and AI',
+    title: 'Mugisha Pacifique | Full-Stack Software Engineer',
+    description: 'Software Engineer at eFiche. Full-stack systems in Next.js, TypeScript, and Python, based in Kigali, Rwanda.',
     type: 'website',
   },
 }

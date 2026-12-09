@@ -49,8 +49,8 @@ const HeroSection = () => {
               Hire Me
             </Link>
             <Link
-              href="/MUGISHA PACIFIQUE.pdf"
-              download="MUGISHA PACIFIQUE.pdf"
+              href="/Mugisha-Pacifique-CV.pdf"
+              download="Mugisha Pacifique CV.pdf"
               className="px-1 inline-block py-1 w-full sm:w-fit rounded-full bg-gradient-to-br from-primary-500 to-secondary-500 hover:bg-slate-800 text-white mt-3"
             >
               <span className="block bg-[#121212] hover:bg-slate-800 rounded-full px-5 py-2">

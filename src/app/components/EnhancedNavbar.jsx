@@ -9,7 +9,7 @@ const navLinks = [
   { title: "Experience", path: "#experience" },
   { title: "Skills", path: "#skills" },
   { title: "Projects", path: "#projects" },
-  { title: "Testimonials", path: "#testimonials" },
+  { title: "Credentials", path: "#credentials" },
   { title: "Contact", path: "#contact" },
 ];
 
@@ -208,8 +208,8 @@ const EnhancedNavbar = () => {
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 0.5 }}
-                  href="/MUGISHA PACIFIQUE.pdf"
-                  download
+                  href="/Mugisha-Pacifique-CV.pdf"
+                  download="Mugisha Pacifique CV.pdf"
                   className="mt-auto px-6 py-3 rounded-lg bg-gradient-to-r from-primary-500 to-secondary-500 text-white font-semibold text-center shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300"
                 >
                   Download CV

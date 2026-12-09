@@ -13,7 +13,7 @@ const EnhancedFooter = () => {
     },
     {
       icon: <FaLinkedin />,
-      href: "https://linkedin.com/in/mugisha-pacifique",
+      href: "https://www.linkedin.com/in/pacifique-mugisha-449a4a3b0",
       label: "LinkedIn",
     },
     {
@@ -25,10 +25,9 @@ const EnhancedFooter = () => {
 
   const quickLinks = [
     { title: "Home", href: "#home" },
-    { title: "About", href: "#about" },
     { title: "Experience", href: "#experience" },
     { title: "Projects", href: "#projects" },
-    { title: "Testimonials", href: "#testimonials" },
+    { title: "Credentials", href: "#credentials" },
     { title: "Contact", href: "#contact" },
   ];
 
@@ -47,7 +46,7 @@ const EnhancedFooter = () => {
           <div className="space-y-4">
             <h3 className="text-xl font-bold">Mugisha Pacifique</h3>
             <p className="text-gray-400 text-sm leading-relaxed">
-              Full-Stack Developer & AI Enthusiast from Rwanda rw | Building innovative solutions with modern technologies
+              Full-Stack Software Engineer and Systems Developer in Kigali. Software Engineer at eFiche.
             </p>
             <div className="flex gap-3">
               {socialLinks.map((link, index) => (
@@ -94,7 +93,7 @@ const EnhancedFooter = () => {
               </p>
               <p>
                 <span className="font-medium text-white">LOCATION:</span>{" "}
-                <span className="block">Kigali, Rwanda rw</span>
+                <span className="block">Kigali, Rwanda</span>
               </p>
               <p>
                 <span className="font-medium text-white">PHONE:</span>{" "}
@@ -103,8 +102,8 @@ const EnhancedFooter = () => {
                 </a>
               </p>
               <p className="text-white font-medium pt-2">
-                <span className="font-medium">AVAILABLE FOR:</span>{" "}
-                <span className="block text-gray-400">Remote Internships & Freelance</span>
+                <span className="font-medium">CURRENT ROLE:</span>{" "}
+                <span className="block text-gray-400">Software Engineer at eFiche</span>
               </p>
             </div>
           </div>
@@ -113,7 +112,7 @@ const EnhancedFooter = () => {
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-gray-800 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-gray-400 text-sm text-center md:text-left">
-            © {currentYear} Mugisha Pacifique. Made with <FaHeart className="inline text-red-500 animate-pulse" /> in Rwanda rw
+            © {currentYear} Mugisha Pacifique. Made with <FaHeart className="inline text-red-500 animate-pulse" /> in Kigali, Rwanda
           </p>
           
           {/* Scroll to Top Button */}
