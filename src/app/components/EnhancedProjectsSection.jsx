@@ -104,84 +104,6 @@ const projectsData = [
   },
 ];
 
-const moreRepos = [
-  {
-    title: "Dataset Request Desk",
-    description: "Clients request robotics datasets, operators fulfil them, and clients accept or reject. FastAPI, PostgreSQL, and Next.js.",
-    category: "Web",
-    gitUrl: "https://github.com/Pacifique5/Dataset-Request-Desk",
-    previewUrl: "https://dataset-request-desk.vercel.app",
-  },
-  {
-    title: "Building Store",
-    description: "Storefront deployed on Vercel.",
-    category: "Web",
-    gitUrl: "https://github.com/Pacifique5/Building-Store",
-    previewUrl: "https://building-store-weld.vercel.app",
-  },
-  {
-    title: "Green South",
-    description: "TypeScript product with a live frontend on Vercel.",
-    category: "Web",
-    gitUrl: "https://github.com/Pacifique5/Green-South",
-    previewUrl: "https://frontend-eta-virid-64.vercel.app",
-  },
-  {
-    title: "UGHE",
-    description: "Next.js homepage for the UGHE test app, rendered from a Django API.",
-    category: "Web",
-    gitUrl: "https://github.com/Pacifique5/UGHE-Frontend",
-  },
-  {
-    title: "EduSphere",
-    description: "Learning platform with courses, authentication, and dashboards. Next.js, NestJS, and PostgreSQL.",
-    category: "Web",
-    gitUrl: "https://github.com/Pacifique5/EduSphere",
-  },
-  {
-    title: "Wallet",
-    description: "Personal finance app for accounts, transactions, and budgets. React, Node, and PostgreSQL.",
-    category: "Web",
-    gitUrl: "https://github.com/Pacifique5/Wallet-Web-Application",
-  },
-  {
-    title: "Street Dunk",
-    description: "Mobile basketball arcade with dunks, layups, and combo scoring. React Native and Expo.",
-    category: "Mobile",
-    gitUrl: "https://github.com/Pacifique5/Street-Dunk-Game",
-  },
-  {
-    title: "Student Grade Prediction",
-    description: "Predicts student performance from study habits, sleep, and scores, with two models and validation.",
-    category: "AI",
-    gitUrl: "https://github.com/Pacifique5/Student-Grade-Prediction",
-  },
-  {
-    title: "Plate Detection",
-    description: "Number-plate pipeline: detection, alignment, OCR, and validation with OpenCV and Tesseract.",
-    category: "AI",
-    gitUrl: "https://github.com/Pacifique5/Plate-Detection",
-  },
-  {
-    title: "Vehicle Analytics",
-    description: "Vehicle sales dashboard in Django and Plotly, with profit analysis and client maps.",
-    category: "Web",
-    gitUrl: "https://github.com/Pacifique5/Vehicle-Analytics-Dashboard",
-  },
-  {
-    title: "Fuel Route API",
-    description: "Django API that plans fuel stops on long routes from thousands of truck stops.",
-    category: "Web",
-    gitUrl: "https://github.com/Pacifique5/Fuel-Route-Api-Django",
-  },
-  {
-    title: "Equipment Management",
-    description: "Requests, allocations, and returns with role-based access. Spring Boot and React.",
-    category: "Web",
-    gitUrl: "https://github.com/Pacifique5/Equipment-Management-System",
-  },
-];
-
 const categories = ["All", "Web", "Mobile", "AI", "Security"];
 
 const ProjectLinks = ({ project }) => (
@@ -191,7 +113,7 @@ const ProjectLinks = ({ project }) => (
         href={project.gitUrl}
         target="_blank"
         rel="noopener noreferrer"
-        className="inline-flex items-center gap-2 px-3 py-2 rounded-lg text-sm font-medium border border-gray-200 dark:border-gray-600 text-gray-800 dark:text-gray-100 hover:border-primary-500 hover:text-primary-600 dark:hover:text-primary-400 transition-colors"
+        className="inline-flex items-center gap-2 px-3 py-2 rounded-lg text-sm font-medium border border-ink/20 dark:border-paper/25 hover:bg-ink hover:text-paper dark:hover:bg-paper dark:hover:text-ink transition-colors"
       >
         <FaGithub />
         Code
@@ -202,7 +124,7 @@ const ProjectLinks = ({ project }) => (
         href={project.previewUrl}
         target="_blank"
         rel="noopener noreferrer"
-        className="inline-flex items-center gap-2 px-3 py-2 rounded-lg text-sm font-medium bg-gray-900 text-white dark:bg-white dark:text-gray-900 hover:opacity-90 transition-opacity"
+        className="inline-flex items-center gap-2 px-3 py-2 rounded-lg text-sm font-medium bg-ink text-paper dark:bg-paper dark:text-ink hover:opacity-90 transition-opacity"
       >
         <FaExternalLinkAlt className="text-xs" />
         Live
@@ -255,7 +177,7 @@ const LeadProject = ({ project }) => (
   <article className="grid lg:grid-cols-2 rounded-3xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 overflow-hidden">
     <ProjectImage project={project} className="aspect-[16/10] lg:aspect-auto lg:min-h-[380px]" />
     <div className="flex flex-col justify-center p-6 sm:p-10 gap-4">
-      <p className="text-xs font-semibold uppercase tracking-[0.18em] text-primary-600 dark:text-primary-400">
+      <p className="text-xs font-semibold uppercase tracking-[0.18em] text-ink/60 dark:text-paper/60">
         From the repository
       </p>
       <h3 className="text-3xl font-bold text-gray-900 dark:text-white">{project.title}</h3>
@@ -302,9 +224,7 @@ const EnhancedProjectsSection = () => {
       >
         <div className="max-w-2xl mb-10">
           <h2 className="text-4xl md:text-5xl font-bold mb-4">
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary-500 to-secondary-500">
-              Projects
-            </span>
+            <span>Projects</span>
           </h2>
           <p className="text-gray-600 dark:text-gray-300 text-lg">
             Screenshots and links taken from the GitHub repositories and the live sites.
@@ -336,40 +256,12 @@ const EnhancedProjectsSection = () => {
           </div>
         </div>
 
-        {moreRepos.filter((repo) => selectedCategory === "All" || repo.category === selectedCategory).length > 0 && (
-          <div className="mt-14">
-            <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-2">More from GitHub</h3>
-            <p className="text-gray-600 dark:text-gray-300 mb-6">
-              Other repositories on the same account, with the live site when one is published.
-            </p>
-            <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4">
-              {moreRepos
-                .filter((repo) => selectedCategory === "All" || repo.category === selectedCategory)
-                .map((repo) => (
-                  <article
-                    key={repo.gitUrl}
-                    className="rounded-2xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 p-5 flex flex-col gap-3"
-                  >
-                    <div className="flex items-center justify-between gap-3">
-                      <h4 className="text-lg font-bold text-gray-900 dark:text-white">{repo.title}</h4>
-                      <span className="text-xs font-medium px-2 py-1 rounded-full bg-gray-100 dark:bg-gray-700 text-gray-600 dark:text-gray-300">
-                        {repo.category}
-                      </span>
-                    </div>
-                    <p className="text-sm leading-relaxed text-gray-600 dark:text-gray-300 flex-1">{repo.description}</p>
-                    <ProjectLinks project={repo} />
-                  </article>
-                ))}
-            </div>
-          </div>
-        )}
-
         <div className="mt-10">
           <a
             href="https://github.com/Pacifique5"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 text-sm font-semibold text-gray-900 dark:text-white hover:text-primary-600 dark:hover:text-primary-400"
+            className="inline-flex items-center gap-2 text-sm font-semibold hover:opacity-70"
           >
             <FaGithub />
             All repositories on GitHub

@@ -47,9 +47,9 @@ const TAB_DATA = [
   },
 ];
 
-const aboutText = `I am Mugisha Pacifique, a full-stack software engineer and cybersecurity graduate of Rwanda Coding Academy, now a Software Engineer at eFiche in Kigali.
-I design production systems: hospital record workflows, dispatch logistics for Nyaruka, biometric attendance with WebAuthn, and offline curriculum delivery with CacheNet.
-I work across JavaScript, TypeScript, Python, and Java, and I keep learning through ALX, ThinkCyber, and the rest of a 25+ credential set.`;
+const aboutText = `I am Mugisha Pacifique, a software engineer and cybersecurity graduate of Rwanda Coding Academy, based in Kigali.
+I work across software engineering, AI, robotics, and cybersecurity, including biometric attendance with WebAuthn and offline curriculum delivery with CacheNet.
+I keep learning through ALX, ThinkCyber, and the rest of a 25+ credential set.`;
 // function splitTextByWords(text, wordsPerLine = 12) {
 //   const words = text.split(' ');
 //   let lines = [];

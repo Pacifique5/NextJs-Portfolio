@@ -46,8 +46,6 @@ const EnhancedContactSection = () => {
   return (
     <section id="contact" className="py-20 relative overflow-hidden">
       {/* Background Elements */}
-      <div className="absolute top-0 right-0 w-96 h-96 bg-primary-500 rounded-full mix-blend-multiply filter blur-3xl opacity-10 animate-float"></div>
-      <div className="absolute bottom-0 left-0 w-96 h-96 bg-secondary-500 rounded-full mix-blend-multiply filter blur-3xl opacity-10 animate-float" style={{ animationDelay: '2s' }}></div>
 
       <motion.div
         ref={ref}
@@ -58,7 +56,7 @@ const EnhancedContactSection = () => {
       >
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold mb-4">
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary-500 to-secondary-500">
+            <span>
               Get In Touch
             </span>
           </h2>
@@ -88,7 +86,7 @@ const EnhancedContactSection = () => {
                     value={formData.name}
                     onChange={handleChange}
                     required
-                    className="w-full px-4 py-3 rounded-lg bg-gray-50 dark:bg-gray-900 border border-gray-300 dark:border-gray-700 text-gray-900 dark:text-white focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-all duration-300"
+                    className="w-full px-4 py-3 rounded-lg bg-gray-50 dark:bg-gray-900 border border-gray-300 dark:border-gray-700 text-gray-900 dark:text-white focus:ring-2 focus:ring-ink dark:focus:ring-paper focus:border-transparent transition-all duration-300"
                     placeholder="John Doe"
                   />
                 </div>
@@ -104,7 +102,7 @@ const EnhancedContactSection = () => {
                     value={formData.email}
                     onChange={handleChange}
                     required
-                    className="w-full px-4 py-3 rounded-lg bg-gray-50 dark:bg-gray-900 border border-gray-300 dark:border-gray-700 text-gray-900 dark:text-white focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-all duration-300"
+                    className="w-full px-4 py-3 rounded-lg bg-gray-50 dark:bg-gray-900 border border-gray-300 dark:border-gray-700 text-gray-900 dark:text-white focus:ring-2 focus:ring-ink dark:focus:ring-paper focus:border-transparent transition-all duration-300"
                     placeholder="john@example.com"
                   />
                 </div>
@@ -121,7 +119,7 @@ const EnhancedContactSection = () => {
                   value={formData.subject}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 rounded-lg bg-gray-50 dark:bg-gray-900 border border-gray-300 dark:border-gray-700 text-gray-900 dark:text-white focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-all duration-300"
+                  className="w-full px-4 py-3 rounded-lg bg-gray-50 dark:bg-gray-900 border border-gray-300 dark:border-gray-700 text-gray-900 dark:text-white focus:ring-2 focus:ring-ink dark:focus:ring-paper focus:border-transparent transition-all duration-300"
                   placeholder="Project Inquiry"
                 />
               </div>
@@ -137,7 +135,7 @@ const EnhancedContactSection = () => {
                   onChange={handleChange}
                   required
                   rows="6"
-                  className="w-full px-4 py-3 rounded-lg bg-gray-50 dark:bg-gray-900 border border-gray-300 dark:border-gray-700 text-gray-900 dark:text-white focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-all duration-300 resize-none"
+                  className="w-full px-4 py-3 rounded-lg bg-gray-50 dark:bg-gray-900 border border-gray-300 dark:border-gray-700 text-gray-900 dark:text-white focus:ring-2 focus:ring-ink dark:focus:ring-paper focus:border-transparent transition-all duration-300 resize-none"
                   placeholder="Tell me about your project..."
                 ></textarea>
               </div>
@@ -148,8 +146,8 @@ const EnhancedContactSection = () => {
                   animate={{ opacity: 1, y: 0 }}
                   className={`p-4 rounded-lg ${
                     formStatus.type === 'success'
-                      ? 'bg-green-500/10 border border-green-500/20 text-green-600 dark:text-green-400'
-                      : 'bg-red-500/10 border border-red-500/20 text-red-600 dark:text-red-400'
+                      ? 'bg-ink/5 border border-ink/20 text-ink dark:bg-paper/5 dark:border-paper/20 dark:text-paper'
+                      : 'bg-ink/5 border border-ink/20 text-ink dark:bg-paper/5 dark:border-paper/20 dark:text-paper'
                   }`}
                 >
                   {formStatus.message}
@@ -159,7 +157,7 @@ const EnhancedContactSection = () => {
               <button
                 type="submit"
                 disabled={isSubmitting}
-                className="w-full px-8 py-4 rounded-lg bg-gradient-to-r from-primary-500 to-secondary-500 hover:from-primary-600 hover:to-secondary-600 text-white font-semibold shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed disabled:transform-none flex items-center justify-center gap-2"
+                className="w-full px-8 py-4 rounded-lg bg-ink text-paper dark:bg-paper dark:text-ink font-semibold hover:opacity-90 transition-opacity duration-300 disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2"
               >
                 {isSubmitting ? (
                   <>

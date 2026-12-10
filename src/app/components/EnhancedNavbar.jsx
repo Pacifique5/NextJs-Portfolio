@@ -9,7 +9,6 @@ const navLinks = [
   { title: "Experience", path: "#experience" },
   { title: "Skills", path: "#skills" },
   { title: "Projects", path: "#projects" },
-  { title: "Credentials", path: "#credentials" },
   { title: "Contact", path: "#contact" },
 ];
 
@@ -84,7 +83,7 @@ const EnhancedNavbar = () => {
           <div className="flex items-center justify-between h-16 lg:h-20">
             {/* Logo */}
             <Link href="/#home" className="flex items-center gap-2 group">
-              <span className="text-xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-primary-500 to-secondary-500 group-hover:scale-105 transition-transform duration-300">
+              <span className="text-xl font-bold text-ink dark:text-paper group-hover:opacity-70 transition-opacity duration-300">
                 Mugisha Pacifique
               </span>
             </Link>
@@ -95,13 +94,13 @@ const EnhancedNavbar = () => {
                 <button
                   key={link.path}
                   onClick={() => handleNavClick(link.path)}
-                  className="relative text-gray-700 dark:text-gray-300 hover:text-primary-500 dark:hover:text-primary-400 font-medium transition-colors duration-300 group"
+                  className="relative text-ink/70 dark:text-paper/70 hover:text-ink dark:hover:text-paper font-medium transition-colors duration-300 group"
                 >
                   {link.title}
                   {activeSection === link.path.substring(1) && (
                     <motion.div
                       layoutId="activeSection"
-                      className="absolute -bottom-1 left-0 right-0 h-0.5 bg-gradient-to-r from-primary-500 to-secondary-500"
+                      className="absolute -bottom-1 left-0 right-0 h-0.5 bg-ink dark:bg-paper"
                     />
                   )}
                 </button>
@@ -125,7 +124,7 @@ const EnhancedNavbar = () => {
                       exit={{ rotate: 90, opacity: 0 }}
                       transition={{ duration: 0.2 }}
                     >
-                      ☀️
+                      <FaSun className="text-xl text-ink dark:text-paper" />
                     </motion.div>
                   ) : (
                     <motion.div
@@ -135,7 +134,7 @@ const EnhancedNavbar = () => {
                       exit={{ rotate: -90, opacity: 0 }}
                       transition={{ duration: 0.2 }}
                     >
-                      🌙
+                      <FaMoon className="text-xl text-ink dark:text-paper" />
                     </motion.div>
                   )}
                 </AnimatePresence>
@@ -195,7 +194,7 @@ const EnhancedNavbar = () => {
                     onClick={() => handleNavClick(link.path)}
                     className={`text-left py-4 px-4 rounded-lg font-medium transition-all duration-300 ${
                       activeSection === link.path.substring(1)
-                        ? "bg-gradient-to-r from-primary-500 to-secondary-500 text-white"
+                        ? "bg-ink text-paper dark:bg-paper dark:text-ink"
                         : "text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800"
                     }`}
                   >
@@ -210,7 +209,7 @@ const EnhancedNavbar = () => {
                   transition={{ delay: 0.5 }}
                   href="/Mugisha-Pacifique-CV.pdf"
                   download="Mugisha Pacifique CV.pdf"
-                  className="mt-auto px-6 py-3 rounded-lg bg-gradient-to-r from-primary-500 to-secondary-500 text-white font-semibold text-center shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300"
+                  className="mt-auto px-6 py-3 rounded-lg bg-ink text-paper dark:bg-paper dark:text-ink font-semibold text-center transition-opacity duration-300 hover:opacity-90"
                 >
                   Download CV
                 </motion.a>

@@ -14,8 +14,7 @@ import {
 const skillCategories = [
   {
     name: "Frontend",
-    icon: "🎨",
-    color: "from-blue-500 to-cyan-500",
+    icon: "💻",
     skills: [
       { name: "Next.js", icon: <SiNextdotjs /> },
       { name: "React", icon: <FaReact /> },
@@ -28,7 +27,6 @@ const skillCategories = [
   {
     name: "Backend",
     icon: "⚙️",
-    color: "from-green-500 to-emerald-500",
     skills: [
       { name: "Node.js", icon: <FaNodeJs /> },
       { name: "NestJS", icon: <SiNestjs /> },
@@ -43,7 +41,6 @@ const skillCategories = [
   {
     name: "Databases",
     icon: "🗄️",
-    color: "from-purple-500 to-pink-500",
     skills: [
       { name: "PostgreSQL", icon: <SiPostgresql /> },
       { name: "MongoDB", icon: <SiMongodb /> },
@@ -54,32 +51,29 @@ const skillCategories = [
   },
   {
     name: "DevOps & Tools",
-    icon: "🛠️",
-    color: "from-orange-500 to-red-500",
+    icon: "🚀",
     skills: [
       { name: "Git & GitHub Actions", icon: <FaGitAlt /> },
       { name: "Docker", icon: <FaDocker /> },
       { name: "Linux", icon: <FaLinux /> },
-      { name: "Vercel", icon: "▲" },
+      { name: "Vercel", icon: "☁️" },
       { name: "Postman", icon: "🧪" },
       { name: "Figma", icon: "🎨" },
     ]
   },
   {
     name: "Security",
-    icon: "🔐",
-    color: "from-indigo-500 to-purple-500",
+    icon: "🛡️",
     skills: [
       { name: "WebAuthn", icon: <FaLock /> },
-      { name: "RBAC", icon: "🛡️" },
+      { name: "RBAC", icon: "🔑" },
       { name: "Offline-first caching", icon: "📡" },
-      { name: "Threat modeling", icon: "🧠" },
+      { name: "Threat modeling", icon: "🔍" },
     ]
   },
   {
     name: "AI & Data",
     icon: "🤖",
-    color: "from-pink-500 to-rose-500",
     skills: [
       { name: "Python", icon: <FaPython /> },
       { name: "TensorFlow", icon: "🧠" },
@@ -101,16 +95,11 @@ const SkillCard = ({ category, index }) => {
       initial={{ opacity: 0, y: 50 }}
       animate={inView ? { opacity: 1, y: 0 } : {}}
       transition={{ duration: 0.5, delay: index * 0.1 }}
-      className="group relative bg-white dark:bg-gray-800 rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-200 dark:border-gray-700 hover:border-transparent overflow-hidden"
+      className="group relative bg-white dark:bg-gray-800 rounded-2xl p-6 shadow-lg border border-gray-200 dark:border-gray-700"
     >
-      {/* Gradient Border on Hover */}
-      <div className={`absolute inset-0 bg-gradient-to-r ${category.color} opacity-0 group-hover:opacity-100 transition-opacity duration-300 -z-10`}></div>
-      <div className="absolute inset-[2px] bg-white dark:bg-gray-800 rounded-2xl -z-10"></div>
-
-      {/* Header */}
       <div className="flex items-center gap-3 mb-6">
         <span className="text-4xl">{category.icon}</span>
-        <h3 className="text-2xl font-bold text-gray-900 dark:text-white">{category.name}</h3>
+        <h3 className="text-2xl font-bold">{category.name}</h3>
       </div>
 
       {/* Skills List */}
@@ -118,9 +107,9 @@ const SkillCard = ({ category, index }) => {
         {category.skills.map((skill, idx) => (
           <span
             key={idx}
-            className="inline-flex items-center gap-2 px-3 py-2 rounded-full bg-gray-100 dark:bg-gray-700/60 text-gray-700 dark:text-gray-200 text-sm font-medium"
+            className="inline-flex items-center gap-2 px-3 py-2 rounded-full border border-ink/10 dark:border-paper/15 text-sm font-medium"
           >
-            <span className="text-base text-gray-600 dark:text-gray-300">{skill.icon}</span>
+            <span className="text-base">{skill.icon}</span>
             {skill.name}
           </span>
         ))}
@@ -145,9 +134,7 @@ const SkillsShowcase = () => {
       >
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold mb-4">
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary-500 to-secondary-500">
-              Technical Skills
-            </span>
+            <span>Technical Skills</span>
           </h2>
           <p className="text-gray-600 dark:text-gray-300 text-lg max-w-2xl mx-auto">
             Languages, frameworks, and systems from production work and the Rwanda Coding Academy curriculum
@@ -186,7 +173,7 @@ const SkillsShowcase = () => {
                 initial={{ opacity: 0, scale: 0.8 }}
                 animate={inView ? { opacity: 1, scale: 1 } : {}}
                 transition={{ duration: 0.3, delay: 0.9 + index * 0.05 }}
-                className="px-6 py-3 bg-gradient-to-r from-primary-500/10 to-secondary-500/10 border border-primary-500/20 rounded-full text-gray-700 dark:text-gray-300 font-medium hover:scale-105 transition-transform duration-300"
+                className="px-6 py-3 border border-ink/15 dark:border-paper/20 rounded-full text-ink/80 dark:text-paper/80 font-medium"
               >
                 {skill}
               </motion.div>

@@ -15,25 +15,25 @@ const FloatingActions = () => {
       icon: <FaArrowUp />,
       label: "↑",
       onClick: scrollToTop,
-      color: "from-primary-500 to-primary-600",
+      color: "bg-ink text-paper dark:bg-paper dark:text-ink",
     },
     {
       icon: <FaEnvelope />,
       label: "Email Me",
       onClick: () => window.location.href = "mailto:Pacifiquem58@gmail.com",
-      color: "from-red-500 to-pink-500",
+      color: "bg-ink text-paper dark:bg-paper dark:text-ink",
     },
     {
       icon: <FaGithub />,
       label: "GitHub",
       onClick: () => window.open("https://github.com/Pacifique5", "_blank"),
-      color: "from-gray-700 to-gray-900",
+      color: "bg-ink text-paper dark:bg-paper dark:text-ink",
     },
     {
       icon: <FaLinkedin />,
       label: "LinkedIn",
       onClick: () => window.open("https://www.linkedin.com/in/pacifique-mugisha-449a4a3b0", "_blank"),
-      color: "from-blue-600 to-blue-800",
+      color: "bg-ink text-paper dark:bg-paper dark:text-ink",
     },
   ];
 
@@ -59,7 +59,7 @@ const FloatingActions = () => {
                 </span>
                 
                 {/* Icon Button */}
-                <div className={`w-12 h-12 rounded-full bg-gradient-to-r ${action.color} flex items-center justify-center text-white shadow-lg hover:shadow-xl transform hover:scale-110 transition-all duration-300`}>
+                <div className={`w-12 h-12 rounded-full ${action.color} flex items-center justify-center shadow-lg transition-opacity duration-300 hover:opacity-80`}>
                   {action.icon}
                 </div>
               </motion.button>
@@ -71,7 +71,7 @@ const FloatingActions = () => {
       {/* Main Toggle Button */}
       <motion.button
         onClick={() => setIsOpen(!isOpen)}
-        className="w-14 h-14 rounded-full bg-gradient-to-r from-primary-500 to-secondary-500 flex items-center justify-center text-white shadow-xl hover:shadow-2xl transform hover:scale-110 transition-all duration-300"
+        className="w-14 h-14 rounded-full bg-ink text-paper dark:bg-paper dark:text-ink flex items-center justify-center shadow-xl transition-opacity duration-300 hover:opacity-90"
         whileHover={{ rotate: 180 }}
         whileTap={{ scale: 0.9 }}
       >

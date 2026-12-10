@@ -3,7 +3,6 @@ import EnhancedHeroSection from "./components/EnhancedHeroSection";
 import ExperienceTimeline from "./components/ExperienceTimeline";
 import SkillsShowcase from "./components/SkillsShowcase";
 import EnhancedProjectsSection from "./components/EnhancedProjectsSection";
-import TestimonialsSection from "./components/TestimonialsSection";
 import EnhancedContactSection from "./components/EnhancedContactSection";
 import EnhancedFooter from "./components/EnhancedFooter";
 import ParticleBackground from "./components/ParticleBackground";
@@ -15,7 +14,7 @@ export default function Home() {
   return (
     <>
       <Loader />
-      <main className="relative flex min-h-screen flex-col bg-white dark:bg-gray-900 text-black dark:text-white overflow-x-hidden">
+      <main className="relative flex min-h-screen flex-col bg-paper text-ink dark:bg-ink dark:text-paper overflow-x-hidden">
         <ParticleBackground />
         <SideDecorations />
         <EnhancedNavbar />
@@ -30,7 +29,6 @@ export default function Home() {
             <ExperienceTimeline />
             <SkillsShowcase />
             <EnhancedProjectsSection />
-            <TestimonialsSection />
             <EnhancedContactSection />
           </div>
         </div>

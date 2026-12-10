@@ -28,14 +28,14 @@ body {
 
 /* Light mode (default) */
 body {
-  background-color: white;
-  color: black;
+  background-color: #f5f4f1;
+  color: #171717;
 }
 
 /* Dark mode styles */
 html.dark body {
-  background: linear-gradient(to bottom, #111827, #000000);
-  color: white;
+  background: #171717;
+  color: #f5f4f1;
 }
 
 /* Custom Scrollbar */
@@ -44,30 +44,35 @@ html.dark body {
 }
 
 ::-webkit-scrollbar-track {
-  background: #f1f1f1;
+  background: #f5f4f1;
 }
 
 html.dark ::-webkit-scrollbar-track {
-  background: #1f2937;
+  background: #171717;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(to bottom, #0ea5e9, #14b8a6);
+  background: #171717;
   border-radius: 5px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: linear-gradient(to bottom, #0284c7, #0d9488);
+  background: #3c3a35;
+}
+
+html.dark ::-webkit-scrollbar-thumb {
+  background: #f5f4f1;
 }
 
 /* Selection */
 ::selection {
-  background-color: rgba(14, 165, 233, 0.3);
-  color: inherit;
+  background-color: #171717;
+  color: #f5f4f1;
 }
 
 html.dark ::selection {
-  background-color: rgba(14, 165, 233, 0.5);
+  background-color: #f5f4f1;
+  color: #171717;
 }
 
 /* Smooth transitions for theme switching */
@@ -110,16 +115,21 @@ html.dark .glass {
 
 /* Gradient text */
 .gradient-text {
-  background: linear-gradient(to right, #0ea5e9, #14b8a6);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  color: #171717;
+}
+
+html.dark .gradient-text {
+  color: #f5f4f1;
 }
 
 /* Focus styles */
 *:focus-visible {
-  outline: 2px solid #0ea5e9;
+  outline: 2px solid #171717;
   outline-offset: 2px;
+}
+
+html.dark *:focus-visible {
+  outline-color: #f5f4f1;
 }
 
 /* Prevent layout shift */

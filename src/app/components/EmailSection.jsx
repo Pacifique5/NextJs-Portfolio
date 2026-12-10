@@ -44,7 +44,6 @@ const EmailSection = () => {
       id="contact"
       className="grid md:grid-cols-2 my-12 md:my-12 py-24 gap-4 relative"
     >
-      <div className="bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-primary-900 to-transparent rounded-full h-80 w-80 z-0 blur-lg absolute top-3/4 -left-4 transform -translate-x-1/2 -translate-1/2"></div>
       <div className="z-10">
         <h5 className="text-xl font-bold text-black dark:text-white my-2">
           Let&apos;s Connect
@@ -66,11 +65,11 @@ const EmailSection = () => {
       </div>
       <div>
         {emailSubmitted ? (
-          <p className="text-green-500 text-sm mt-2">
+          <p className="text-ink dark:text-paper text-sm mt-2">
             Email sent successfully!
           </p>
         ) : (
-          <form className="flex flex-col space-y-6 bg-white/5 p-8 rounded-2xl backdrop-blur-sm shadow-lg border border-sky-200/10" onSubmit={handleSubmit}>
+          <form className="flex flex-col space-y-6 bg-white/5 p-8 rounded-2xl backdrop-blur-sm shadow-lg border border-ink/10" onSubmit={handleSubmit}>
             <div className="mb-6">
               <label
                 htmlFor="email"
@@ -83,7 +82,7 @@ const EmailSection = () => {
                 type="email"
                 id="email"
                 required
-                className="bg-[#18191E] dark:bg-[#f0f0f0] border border-sky-500/20 placeholder-[#9CA2A9] dark:placeholder-[#6B7280] text-gray-100 dark:text-black text-sm rounded-xl block w-full p-3 transition-all duration-300 focus:ring-2 focus:ring-sky-500 focus:border-transparent outline-none"
+                className="bg-[#18191E] dark:bg-[#f0f0f0] border border-ink/20 placeholder-[#9CA2A9] dark:placeholder-[#6B7280] text-gray-100 dark:text-black text-sm rounded-xl block w-full p-3 transition-all duration-300 focus:ring-2 focus:ring-ink focus:border-transparent outline-none"
                 placeholder="pacifiquem58@gmail.com"
               />
             </div>
@@ -99,7 +98,7 @@ const EmailSection = () => {
                 type="text"
                 id="subject"
                 required
-                className="bg-[#18191E] dark:bg-[#f0f0f0] border border-sky-500/20 placeholder-[#9CA2A9] dark:placeholder-[#6B7280] text-gray-100 dark:text-black text-sm rounded-xl block w-full p-3 transition-all duration-300 focus:ring-2 focus:ring-sky-500 focus:border-transparent outline-none"
+                className="bg-[#18191E] dark:bg-[#f0f0f0] border border-ink/20 placeholder-[#9CA2A9] dark:placeholder-[#6B7280] text-gray-100 dark:text-black text-sm rounded-xl block w-full p-3 transition-all duration-300 focus:ring-2 focus:ring-ink focus:border-transparent outline-none"
                 placeholder="What's up"
               />
             </div>
@@ -114,13 +113,13 @@ const EmailSection = () => {
                 name="message"
                 id="message"
                 rows="4"
-                className="bg-[#18191E] dark:bg-[#f0f0f0] border border-sky-500/20 placeholder-[#9CA2A9] dark:placeholder-[#6B7280] text-gray-100 dark:text-black text-sm rounded-xl block w-full p-3 transition-all duration-300 focus:ring-2 focus:ring-sky-500 focus:border-transparent outline-none resize-none"
+                className="bg-[#18191E] dark:bg-[#f0f0f0] border border-ink/20 placeholder-[#9CA2A9] dark:placeholder-[#6B7280] text-gray-100 dark:text-black text-sm rounded-xl block w-full p-3 transition-all duration-300 focus:ring-2 focus:ring-ink focus:border-transparent outline-none resize-none"
                 placeholder="Let's talk business ..."
               />
             </div>
             <button
               type="submit"
-              className="bg-gradient-to-r from-sky-500 to-teal-500 hover:from-sky-600 hover:to-teal-600 text-white font-medium py-3 px-5 rounded-xl w-full transition-all duration-300 transform hover:scale-[1.02] hover:shadow-lg active:scale-[0.98] flex items-center justify-center gap-2"
+              className="bg-ink text-paper dark:bg-paper dark:text-ink font-medium py-3 px-5 rounded-xl w-full transition-opacity duration-300 hover:opacity-90 flex items-center justify-center gap-2"
             >
               <span>Send Message</span>
               <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">

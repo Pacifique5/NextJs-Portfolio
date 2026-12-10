@@ -17,7 +17,7 @@ export const Loader = () => {
     <AnimatePresence>
       {loading && (
         <motion.div
-          className="fixed inset-0 bg-gradient-to-br from-gray-900 via-gray-800 to-black flex items-center justify-center z-[9999] overflow-hidden"
+          className="fixed inset-0 bg-ink text-paper flex items-center justify-center z-[9999] overflow-hidden"
           initial={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           transition={{ duration: 0.5 }}
@@ -25,7 +25,7 @@ export const Loader = () => {
           {/* Animated Background Gradient Orbs */}
           <div className="absolute inset-0 overflow-hidden">
             <motion.div
-              className="absolute top-1/4 left-1/4 w-96 h-96 bg-primary-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20"
+              className="absolute top-1/4 left-1/4 w-96 h-96 bg-paper rounded-full filter blur-3xl opacity-5"
               animate={{
                 scale: [1, 1.2, 1],
                 x: [0, 50, 0],
@@ -38,7 +38,7 @@ export const Loader = () => {
               }}
             />
             <motion.div
-              className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-secondary-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20"
+              className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-paper rounded-full filter blur-3xl opacity-5"
               animate={{
                 scale: [1, 1.3, 1],
                 x: [0, -50, 0],
@@ -51,7 +51,7 @@ export const Loader = () => {
               }}
             />
             <motion.div
-              className="absolute top-1/2 left-1/2 w-96 h-96 bg-accent-purple rounded-full mix-blend-multiply filter blur-3xl opacity-20"
+              className="absolute top-1/2 left-1/2 w-96 h-96 bg-paper rounded-full filter blur-3xl opacity-5"
               animate={{
                 scale: [1, 1.4, 1],
                 rotate: [0, 180, 360],
@@ -69,7 +69,7 @@ export const Loader = () => {
             {[...Array(8)].map((_, i) => (
               <motion.div
                 key={i}
-                className="absolute w-2 h-2 rounded-full bg-gradient-to-br from-primary-500 to-secondary-500"
+                className="absolute w-2 h-2 rounded-full bg-paper"
                 style={{
                   top: `${Math.random() * 100}%`,
                   left: `${Math.random() * 100}%`,
@@ -100,14 +100,14 @@ export const Loader = () => {
             {/* Logo Container with Orbit Rings */}
             <div className="relative w-[180px] h-[180px]">
               {/* Outer Glow */}
-              <div className="absolute inset-0 bg-gradient-to-r from-primary-500 via-secondary-500 to-accent-purple rounded-full blur-2xl opacity-30 animate-pulse" />
+              <div className="absolute inset-0 bg-paper rounded-full blur-2xl opacity-10" />
 
               {/* Orbit Rings */}
               <motion.div
                 className="absolute w-full h-full border-[3px] border-transparent rounded-full"
                 style={{
-                  borderTopColor: "#0ea5e9",
-                  borderRightColor: "#14b8a6",
+                  borderTopColor: "#f5f4f1",
+                  borderRightColor: "#f5f4f1",
                 }}
                 animate={{ rotate: 360 }}
                 transition={{
@@ -119,8 +119,8 @@ export const Loader = () => {
               <motion.div
                 className="absolute w-[80%] h-[80%] top-[10%] left-[10%] border-[3px] border-transparent rounded-full"
                 style={{
-                  borderTopColor: "#14b8a6",
-                  borderRightColor: "#a855f7",
+                  borderTopColor: "#f5f4f1",
+                  borderRightColor: "#f5f4f1",
                 }}
                 animate={{ rotate: -360 }}
                 transition={{
@@ -132,8 +132,8 @@ export const Loader = () => {
               <motion.div
                 className="absolute w-[60%] h-[60%] top-[20%] left-[20%] border-[3px] border-transparent rounded-full"
                 style={{
-                  borderTopColor: "#a855f7",
-                  borderRightColor: "#ec4899",
+                  borderTopColor: "#f5f4f1",
+                  borderRightColor: "#f5f4f1",
                 }}
                 animate={{ rotate: 360 }}
                 transition={{
@@ -157,10 +157,10 @@ export const Loader = () => {
                 }}
               >
                 <div className="relative">
-                  <div className="absolute inset-0 text-[6rem] blur-xl opacity-50">
+                  <div className="absolute inset-0 text-[6rem] blur-xl opacity-40">
                     💼
                   </div>
-                  <div className="relative text-[6rem] filter drop-shadow-[0_0_30px_rgba(14,165,233,0.8)]">
+                  <div className="relative text-[6rem]">
                     💼
                   </div>
                 </div>
@@ -170,7 +170,7 @@ export const Loader = () => {
             {/* Text Container */}
             <div className="flex flex-col items-center gap-4">
               <motion.h2
-                className="text-3xl md:text-5xl font-bold bg-gradient-to-r from-primary-400 via-secondary-500 to-accent-purple bg-clip-text text-transparent"
+                className="text-3xl md:text-5xl font-bold text-paper"
                 style={{
                   backgroundSize: "200% 200%",
                 }}
@@ -208,7 +208,7 @@ export const Loader = () => {
                   },
                 }}
               >
-                Full-Stack Software Engineer | eFiche
+                Software Engineering · AI · Robotics · Cybersecurity
               </motion.p>
             </div>
 
@@ -216,7 +216,7 @@ export const Loader = () => {
             <div className="w-[400px] max-w-[90vw]">
               <div className="h-2 bg-gray-700/50 rounded-full overflow-hidden relative backdrop-blur-sm border border-gray-600/30">
                 <motion.div
-                  className="h-full bg-gradient-to-r from-primary-500 via-secondary-500 to-accent-purple rounded-full relative overflow-hidden"
+                  className="h-full bg-paper rounded-full relative overflow-hidden"
                   initial={{ width: "0%" }}
                   animate={{
                     width: "100%",

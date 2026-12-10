@@ -9,7 +9,7 @@ const variants = {
 
 const TabButton = ({ active, selectTab, children }) => {
   const buttonClasses = active
-    ? "text-black dark:text-white border-b border-primary-500"
+    ? "text-ink dark:text-paper border-b border-ink dark:border-paper"
     : "text-gray-600 dark:text-[#ADB7BE] hover:text-black dark:hover:text-white";
 
   return (

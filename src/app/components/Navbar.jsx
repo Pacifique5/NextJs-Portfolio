@@ -39,7 +39,7 @@ const Navbar = () => {
       <div className="flex container lg:py-4 flex-wrap items-center justify-between mx-auto px-4 py-2">
         <Link 
           href={"/"} 
-          className="text-black dark:text-white font-semibold hover:text-primary-500 dark:hover:text-primary-400 transition-colors"
+          className="text-ink dark:text-paper font-semibold hover:opacity-70 transition-opacity"
         >
           Home
         </Link>
@@ -48,7 +48,7 @@ const Navbar = () => {
             <Link 
               key={link.title} 
               href={link.path} 
-              className="text-gray-600 dark:text-gray-300 ml-4 hover:text-primary-500 dark:hover:text-primary-400 transition-colors"
+              className="text-ink/70 dark:text-paper/70 ml-4 hover:text-ink dark:hover:text-paper transition-colors"
             >
               {link.title}
             </Link>

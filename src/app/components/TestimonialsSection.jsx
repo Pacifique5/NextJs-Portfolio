@@ -57,10 +57,10 @@ const testimonials = [
 
 const TestimonialCard = ({ testimonial }) => {
   return (
-    <div className="flex-shrink-0 w-[350px] md:w-[400px] bg-white dark:bg-gray-800 rounded-2xl p-6 shadow-xl border border-gray-200 dark:border-gray-700 hover:border-primary-500 dark:hover:border-primary-500 transition-all duration-300 mx-3">
+    <div className="flex-shrink-0 w-[350px] md:w-[400px] bg-paper dark:bg-ink rounded-2xl p-6 border border-ink/15 dark:border-paper/20 mx-3">
       {/* Quote Icon */}
       <div className="mb-4">
-        <FaCertificate className="text-3xl text-primary-500/40" />
+        <FaCertificate className="text-3xl text-ink/30 dark:text-paper/30" />
       </div>
 
       <h4 className="text-xl font-bold text-gray-900 dark:text-white mb-2">
@@ -69,7 +69,7 @@ const TestimonialCard = ({ testimonial }) => {
       <p className="text-gray-700 dark:text-gray-300 text-base leading-relaxed mb-4">
         {testimonial.role}
       </p>
-      <p className="text-xs font-medium uppercase tracking-wide text-primary-600 dark:text-primary-400">
+      <p className="text-xs font-medium uppercase tracking-wide text-ink/60 dark:text-paper/60">
         {testimonial.relationship}
       </p>
     </div>
@@ -123,8 +123,6 @@ const TestimonialsSection = () => {
   return (
     <section id="credentials" className="py-20 relative overflow-hidden">
       {/* Background Elements */}
-      <div className="absolute top-0 left-0 w-96 h-96 bg-secondary-500 rounded-full mix-blend-multiply filter blur-3xl opacity-10 animate-float"></div>
-      <div className="absolute bottom-0 right-0 w-96 h-96 bg-primary-500 rounded-full mix-blend-multiply filter blur-3xl opacity-10 animate-float" style={{ animationDelay: '2s' }}></div>
 
       <motion.div
         ref={ref}
@@ -135,7 +133,7 @@ const TestimonialsSection = () => {
       >
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold mb-4">
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary-500 to-secondary-500">
+            <span>
               Credentials & References
             </span>
           </h2>
@@ -174,7 +172,7 @@ const TestimonialsSection = () => {
           className="grid grid-cols-3 gap-6 mt-16 max-w-3xl mx-auto"
         >
           <div className="text-center p-6 bg-white dark:bg-gray-800 rounded-xl shadow-lg border border-gray-200 dark:border-gray-700">
-            <div className="text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-primary-500 to-secondary-500 mb-2">
+            <div className="text-4xl font-bold mb-2">
               25+
             </div>
             <div className="text-gray-600 dark:text-gray-400 text-sm">
@@ -182,7 +180,7 @@ const TestimonialsSection = () => {
             </div>
           </div>
           <div className="text-center p-6 bg-white dark:bg-gray-800 rounded-xl shadow-lg border border-gray-200 dark:border-gray-700">
-            <div className="text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-primary-500 to-secondary-500 mb-2">
+            <div className="text-4xl font-bold mb-2">
               RCA
             </div>
             <div className="text-gray-600 dark:text-gray-400 text-sm">
@@ -190,7 +188,7 @@ const TestimonialsSection = () => {
             </div>
           </div>
           <div className="text-center p-6 bg-white dark:bg-gray-800 rounded-xl shadow-lg border border-gray-200 dark:border-gray-700">
-            <div className="text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-primary-500 to-secondary-500 mb-2">
+            <div className="text-4xl font-bold mb-2">
               eFiche
             </div>
             <div className="text-gray-600 dark:text-gray-400 text-sm break-all">

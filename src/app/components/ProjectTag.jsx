@@ -3,7 +3,7 @@ import React from "react";
 
 const ProjectTag = ({ name, onClick, isSelected }) => {
   const buttonStyles = isSelected
-    ? "text-white border-primary-500"
+    ? "text-paper bg-ink dark:text-ink dark:bg-paper border-ink dark:border-paper"
     : "text-[#ADB7BE] border-slate-600 hover:border-white";
   return (
     <button

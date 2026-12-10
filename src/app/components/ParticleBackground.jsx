@@ -41,7 +41,9 @@ const ParticleBackground = () => {
       }
 
       draw() {
-        ctx.fillStyle = `rgba(14, 165, 233, ${this.opacity})`;
+        const light = document.documentElement.classList.contains("dark");
+        const tone = light ? "245, 244, 241" : "23, 23, 23";
+        ctx.fillStyle = `rgba(${tone}, ${this.opacity})`;
         ctx.beginPath();
         ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
         ctx.fill();
@@ -72,7 +74,9 @@ const ParticleBackground = () => {
           const distance = Math.sqrt(dx * dx + dy * dy);
 
           if (distance < 100) {
-            ctx.strokeStyle = `rgba(14, 165, 233, ${0.1 * (1 - distance / 100)})`;
+            const light = document.documentElement.classList.contains("dark");
+            const tone = light ? "245, 244, 241" : "23, 23, 23";
+            ctx.strokeStyle = `rgba(${tone}, ${0.15 * (1 - distance / 100)})`;
             ctx.lineWidth = 1;
             ctx.beginPath();
             ctx.moveTo(a.x, a.y);
