@@ -22,11 +22,11 @@ export default function Home() {
         <FloatingActions />
         
         <div className="relative z-10">
-          <div id="home" className="container mx-auto px-4 sm:px-6 lg:px-8">
+          <div id="home" className="container mx-auto px-4 sm:px-6 lg:px-8 xl:px-28">
             <EnhancedHeroSection />
           </div>
           
-          <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="container mx-auto px-4 sm:px-6 lg:px-8 xl:px-28">
             <ExperienceTimeline />
             <SkillsShowcase />
             <EnhancedProjectsSection />
